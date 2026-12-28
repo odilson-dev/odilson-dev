@@ -20,7 +20,7 @@ Hi, I'm Odilson, a self-taught software developer. I learned to code through [**
 
 - 💬 Ask me about **FullStack Web Development and Mobile Apps**
 
-- 📫 How to reach me **italisodilsonwoodly@gmail.com**
+- 📫 How to reach me **hello@odilsonitalis.com**
 
 - 🧠 I'm currently building an **E-commerce App**
 - 🤝 I'm open to collaborating on interesting projects
